@@ -13,24 +13,6 @@ This repository contains implementations of Convolutional Neural Networks (CNNs)
 
 ## Repository Structure
 
-```
-Neural-Networks-Deep-Learning/
-│
-├── 01-CNN-Image-Classification/
-│   ├── train_cnn_cifar10.ipynb
-│   └── report_cnn_cifar10.pdf
-│
-├── 02-SVM-Image-Classification/
-│   ├── svm_classifier.ipynb
-│   └── report_svm_cifar10.pdf
-│
-├── 03-RBFNN-Classification/
-│   ├── train_rbfnn_classifier.ipynb
-│   └── report_rbfnn_classification.pdf
-│
-└── README.md
-```
-
 ### Project Descriptions
 
 **01-CNN-Image-Classification**  
@@ -50,8 +32,8 @@ Implementation of a Radial Basis Function Neural Network (RBFNN) for non-linear 
 - NumPy
 - Scikit-Learn
 - Matplotlib
-- PyTorch / TensorFlow *(retain whichever framework was used)*
-- CIFAR-10 dataset (loaded via `torchvision.datasets` or `tensorflow.keras.datasets`)
+- TensorFlow / Keras
+- CIFAR-10 dataset (loaded via `keras.datasets` / `tensorflow.keras.datasets`)
 
 ---
 
@@ -82,7 +64,7 @@ jupyter notebook train_rbfnn_classifier.ipynb
 
 > Dependencies can be installed via:
 > ```bash
-> pip install numpy scikit-learn matplotlib torch torchvision
+> pip install numpy scikit-learn matplotlib tensorflow
 > ```
 
 ---
